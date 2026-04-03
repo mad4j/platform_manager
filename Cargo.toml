@@ -1,0 +1,3 @@
+[workspace]
+members = ["roe", "application_manager"]
+resolver = "2"
