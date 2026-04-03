@@ -26,6 +26,9 @@ use proto::application_manager::{
 };
 use proto::deploy_manager::{deploy_manager_client::DeployManagerClient, DeployRequest};
 
+/// Metadata tracked in memory for a deployed application instance.
+/// Only the human-readable name is retained; the unique ID is stored
+/// as the corresponding HashMap key.
 struct ActiveApp {
     app_name: String,
 }
